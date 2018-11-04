@@ -11,8 +11,6 @@
  * fix Date Range Issues... or check filters only on submit
  * GraphQL using Prisma or Hasura
  * https://github.com/vuetifyjs/vuetify/pull/5232
-
-### KIV
  * Take note of the following github issues
    * Fixed Table Header:
       * https://github.com/vuetifyjs/vuetify/issues/154

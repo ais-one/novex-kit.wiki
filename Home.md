@@ -2,7 +2,6 @@
 
 ### Priority Tasks
  * continue with REST implementation
- * add example of using firebase onSnapshot
  * automated testing
 
 ### Not Urgent

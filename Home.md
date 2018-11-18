@@ -1,10 +1,6 @@
 ## Upcoming Release
 
-### Version 0.1.3 - Estimate 2018 Nov 18 (was 2018 Nov 11) - Latest updates are in develop branch if you are keen to see progress
- * chore: upgraded to vuetify 1.3.7
- * improvement: add v-btn-toggle, grouped input [Alpha Version - Specification May Change]
- * improvement: [NON BREAKING CHANGE] please use 'field' instead of 'type' for Form & Filter inputs, 'type' will be deprecated and removed in future releases
- * bug fix: confirmation dialog logic for update and create was wrong
+### Version 0.1.4 - [No Release Date Yet] - Latest updates are in develop branch if you are keen to see progress
  * work in progress: REST API Example
    * Login - Done
    * Show table - In progress

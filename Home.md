@@ -11,6 +11,10 @@
    * Show nested table (one to many) - In progress
    * Show table (many to many) - In progress
 
+### DEPRECATED CODE TO BE REMOVED IN v0.2.0
+ * v0.1.4 - CRUD operations to return object instead of number
+ * v0.1.3 - use 'field' instead of 'type' for Form and Filter inputs
+
 ## TODO
 
 ### Priority

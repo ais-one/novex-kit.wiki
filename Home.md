@@ -1,6 +1,7 @@
 ## Upcoming Release (Planned - 01 Dec 2018 2100 +8 GMT)
 
-### Version 0.1.4 [NO BREAKING CHANGES]
+### Version 0.1.4
+ * NO BREAKING CHANGES
  * chore: upgraded to vuetify 1.3.11
  * improvement: hide vue-i18n warning messages - @/lang.js
  * improvement: you can return your own object for CRUD operations (see readme). return of hard-coded numbers will be DEPRECATED

@@ -1,4 +1,4 @@
-## Upcoming Release (Planned - 01 Dec 2018 2100 +8 GMT)
+## Upcoming Release (Planned - 15 Dec 2018 2100 +8 GMT)
 
 ### Version 0.1.5
  * work in progress: REST API Example

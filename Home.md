@@ -1,7 +1,10 @@
-## Upcoming Release (Planned - 15 Dec 2018 2100 +8 GMT)
+## Upcoming Release (Planned - 31 Dec 2018 2100 +8 GMT)
+
+Major work in progress to merge Nuxt & REST example. Nuxt will be SPA mode
 
 ### Version 0.1.5
- * work in progress: REST API Example
+ * chore: upgraded to vuetify 1.3.14
+ * work in progress: REST API Example (merge Nuxt & REST example, use Nuxt SPA)
    * Login - Done
    * Show table - In progress
    * Show nested table (one to many) - In progress

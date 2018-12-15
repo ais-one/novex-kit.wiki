@@ -2,6 +2,8 @@
 
 Major work in progress to merge Nuxt & REST example. Nuxt will be SPA mode
 
+Will try and add in websocket where update on one client will be pushed to other clients
+
 ### Version 0.1.5
  * chore: upgraded to vuetify 1.3.14
  * work in progress: REST API Example (merge Nuxt & REST example, use Nuxt SPA)

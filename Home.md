@@ -1,8 +1,8 @@
 ## Upcoming Release (Planned - 31 Dec 2018 2100 +8 GMT)
 
-Major work in progress to merge Nuxt & REST example. Nuxt will be SPA mode
+Major work in progress to merge Nuxt & REST example. Nuxt will be SPA mode (2018 Dec 15)
 
-Will try and add in websocket where update on one client will be pushed to other clients
+Will try and add in websocket where update on one client will be pushed to other clients (2018 Dec 15)
 
 ### Version 0.1.5
  * chore: upgraded to vuetify 1.3.14

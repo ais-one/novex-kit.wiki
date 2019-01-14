@@ -1,12 +1,14 @@
-## Upcoming Release (Planned - 31 Dec 2018 2100 +8 GMT)
+## Latest Release (14 Jan 2019 1800 +8 GMT)
 
-Major work in progress to merge Nuxt & REST example. Nuxt will be SPA mode (2018 Dec 15)
+[https://github.com/ais-one/vue-crud-x/releases/tag/0.1.5](https://github.com/ais-one/vue-crud-x/releases/tag/0.1.5)
 
-Will try and add in websocket where update on one client will be pushed to other clients (2018 Dec 15)
+## Upcoming Release (Planned - 28 Feb 2019)
+ * Major work in progress to merge Nuxt & REST example. Nuxt will be SPA mode (2018 Dec 15)
+ * Will try and add in websocket where update on one client will be pushed to other clients (2018 Dec 15)
 
-### Version 0.1.5
- * chore: upgraded to vuetify 1.3.14
+### Version 0.1.6
  * work in progress: REST API Example (merge Nuxt & REST example, use Nuxt SPA)
+   * Choose whether to use MongoDB or SQLite
    * Login - Done
    * Show table - In progress
    * Show nested table (one to many) - In progress

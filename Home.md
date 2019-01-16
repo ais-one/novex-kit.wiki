@@ -7,8 +7,11 @@
  * Will try and add in websocket where update on one client will be pushed to other clients (2018 Dec 15)
 
 ### Version 0.1.6
+ * fix: (issue 44) metadata from firestore
  * work in progress: REST API Example (merge Nuxt & REST example, use Nuxt SPA)
-   * Choose whether to use MongoDB or SQLite
+   * Important: deciding whether to use MongoDB or SQLite
+     * We will use both...
+   * Get relational example working
    * Login - Done
    * Show table - In progress
    * Show nested table (one to many) - In progress

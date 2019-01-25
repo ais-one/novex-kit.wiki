@@ -3,8 +3,9 @@
 [https://github.com/ais-one/vue-crud-x/releases/tag/0.1.6](https://github.com/ais-one/vue-crud-x/releases/tag/0.1.6)
 
 ## Upcoming Release (Planned - 28 Feb 2019)
- * Major work in progress to merge Nuxt & REST example. Nuxt will be SPA mode (2018 Dec 15)
- * Will try and add in websocket where update on one client will be pushed to other clients (2018 Dec 15)
+ * Major work in progress to create Nuxt & Vanilla Vue to connect to REST Server example.
+ * First will be Vanilla Vue
+ * Next Nuxt SPA, then it will be converted to SSR
 
 ### Version 0.1.7
  * chore: version updates for Vuetify & VueJS
@@ -35,4 +36,4 @@
       * https://github.com/vuetifyjs/vuetify/pull/3833
    * Infinite Scroll:  https://github.com/vuetifyjs/vuetify/issues/3538
  * No need vuelidate or vee-validate, use validation availble in Vuetify - see if it is possible to make common validation rules
- * Look into abort/timeout for async operations without abort/timeout feature
+ * Look into abort/timeout for async operations without abort/timeout feature (use rxJS)

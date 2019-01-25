@@ -1,21 +1,16 @@
-## Latest Release (14 Jan 2019 1800 +8 GMT)
+## Latest Release (15 Jan 2019 1500 +8 GMT)
 
-[https://github.com/ais-one/vue-crud-x/releases/tag/0.1.5](https://github.com/ais-one/vue-crud-x/releases/tag/0.1.5)
+[https://github.com/ais-one/vue-crud-x/releases/tag/0.1.5](https://github.com/ais-one/vue-crud-x/releases/tag/0.1.6)
 
 ## Upcoming Release (Planned - 28 Feb 2019)
  * Major work in progress to merge Nuxt & REST example. Nuxt will be SPA mode (2018 Dec 15)
  * Will try and add in websocket where update on one client will be pushed to other clients (2018 Dec 15)
 
-### Version 0.1.6
- * fix: (issue 44) metadata from firestore
- * work in progress: REST API Example (merge Nuxt & REST example, use Nuxt SPA)
-   * Important: deciding whether to use MongoDB or SQLite
-     * We will use both...
-   * Get relational example working
-   * Login - Done
-   * Show table - In progress
-   * Show nested table (one to many) - In progress
-   * Show table (many to many) - In progress
+### Version 0.1.7
+ * chore: version updates for Vuetify & VueJS
+ * work in progress: Frontend REST example
+   * TBD - Nuxt (SPA first then transition to SSR)
+   * TBD - Vanilla VueJS
 
 ### DEPRECATED CODE TO BE REMOVED IN v0.2.0
  * v0.1.4 - CRUD operations to return object instead of number

@@ -1,6 +1,6 @@
 ## Latest Release (15 Jan 2019 1500 +8 GMT)
 
-[https://github.com/ais-one/vue-crud-x/releases/tag/0.1.5](https://github.com/ais-one/vue-crud-x/releases/tag/0.1.6)
+[https://github.com/ais-one/vue-crud-x/releases/tag/0.1.6](https://github.com/ais-one/vue-crud-x/releases/tag/0.1.6)
 
 ## Upcoming Release (Planned - 28 Feb 2019)
  * Major work in progress to merge Nuxt & REST example. Nuxt will be SPA mode (2018 Dec 15)

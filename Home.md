@@ -8,7 +8,11 @@
  * Next Nuxt SPA, then it will be converted to SSR
 
 ### Version 0.1.7
+ * improvement: code refactor in progress (make it easier to use)
+ * improvement: add slots for filter form and edit form
+ * improvement: remove summary component (use slot instead)
  * chore: version updates for Vuetify & VueJS
+ * chore: implement testing
  * work in progress: Frontend REST example
    * TBD - Nuxt (SPA first then transition to SSR)
    * TBD - Vanilla VueJS

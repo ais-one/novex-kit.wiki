@@ -7,7 +7,6 @@
 ### Version 0.1.8
  * improvement: add test
  * work in progress: start on NUXT (do SPA first then SSR)
- * improvement: remove summary component (use slot instead)
  * chore: version updates for Vuetify & VueJS
 
 ### DEPRECATED CODE TO BE REMOVED IN v0.2.0

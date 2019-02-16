@@ -1,20 +1,23 @@
-## Latest Release (31 Jan 2019 1140 +8 GMT)
+## Latest Release (16 Feb 2019 2225 +8 GMT)
 
-[https://github.com/ais-one/vue-crud-x/releases/tag/0.1.7](https://github.com/ais-one/vue-crud-x/releases/tag/0.1.7)
+[https://github.com/ais-one/vue-crud-x/releases/tag/0.1.8](https://github.com/ais-one/vue-crud-x/releases/tag/0.1.8)
 
-## Upcoming Release (Planned - 28 Feb 2019)
+## Upcoming Release (Planned - 15 Mar 2019)
 
-### Version 0.1.8
- * improvement: add test
- * work in progress: start on NUXT (do SPA first then SSR)
+### Version 0.1.9
+ * improvement: add test from dredd.io when ready
+ * improvement: improve i18n
+ * improvement: add GraphQL
+ * improvement: Use lit-element Web Component
+ * work in progress: clean up and improve code when possible
  * chore: version updates for Vuetify & VueJS
 
 ### DEPRECATED CODE TO BE REMOVED IN v0.2.0
+ * v0.1.7 - remove import of vue components, use scoped-slots
  * v0.1.4 - CRUD operations to return object instead of number
  * v0.1.3 - use 'field' instead of 'type' for Form and Filter inputs
 
 ## TODO
- * improve i18n
  * RESTful++ Backend For Testing
    * Non-essential items
      * Multiple File upload example (to local folder)
@@ -22,7 +25,6 @@
      * Graphql
      * Logging
      * Security Improvements
-     * Social Logins
  * https://github.com/ais-one/vue-crud-x/issues/32
  * fix Date Range Issues... or check filters only on submit
  * GraphQL using Prisma or Hasura

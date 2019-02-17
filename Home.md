@@ -1,10 +1,10 @@
-## Latest Release (16 Feb 2019 2225 +8 GMT)
+## Latest Release (2019 Feb 17 1645 +8 GMT)
 
-[https://github.com/ais-one/vue-crud-x/releases/tag/0.1.8](https://github.com/ais-one/vue-crud-x/releases/tag/0.1.8)
+[https://github.com/ais-one/vue-crud-x/releases/tag/0.1.9](https://github.com/ais-one/vue-crud-x/releases/tag/0.1.9)
 
 ## Upcoming Release (Planned - 15 Mar 2019)
 
-### Version 0.1.9
+### Version 0.1.10
  * improvement: add test from dredd.io when ready
  * improvement: improve i18n
  * improvement: add GraphQL

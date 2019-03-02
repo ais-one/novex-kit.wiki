@@ -5,10 +5,10 @@
 ## Upcoming Release (Planned - 15 Mar 2019)
 
 ### Version 0.1.10
+ * improvement: Use lit-element Web Component sample (DONE)
+ * improvement: improve i18n (DONE)
+ * improvement: add GraphQL (INPROGRESS)
  * improvement: add test from dredd.io when ready
- * improvement: improve i18n
- * improvement: add GraphQL
- * improvement: Use lit-element Web Component
  * work in progress: clean up and improve code when possible
  * chore: version updates for Vuetify & VueJS
 

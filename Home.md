@@ -1,15 +1,15 @@
-## Latest Release (2019 Mar 21 0630 +8 GMT)
+## Latest Release (2019 Apr 25 0815 +8 GMT)
 
-[https://github.com/ais-one/vue-crud-x/releases/tag/0.1.10](https://github.com/ais-one/vue-crud-x/releases/tag/0.1.10)
+[https://github.com/ais-one/vue-crud-x/releases/tag/0.1.11](https://github.com/ais-one/vue-crud-x/releases/tag/0.1.11)
 
-## Upcoming Release (Planned - 15 Apr 2019)
+## Upcoming Release (Planned - 25 May 2019)
 
-### Version 0.1.11
- * improvement: (INPROGRESS) add GraphQL
- * improvement: (KIV) add test from dredd.io when ready
- * work in progress: clean up and improve code when possible
- * chore: VuetifyJS 2 & VueJS 3 updates
+### Version 0.1.12
+ * improvement: add test from dredd.io when ready
+ * improvement: more graphql features if possible (optimistic UI, refetch queries, cache)
+ * chore: clean up and improve code when possible
  * chore: package updates
+ * chore: monitor VuetifyJS 2 & VueJS 3 updates, start migration from beta release onwards
 
 ### DEPRECATED CODE TO BE REMOVED IN v0.2.0
  * v0.1.7 - remove import of vue components, use scoped-slots
@@ -17,7 +17,8 @@
  * v0.1.3 - use 'field' instead of 'type' for Form and Filter inputs
 
 ## TODO
- * Graphql using Apollo
+ * More GraphQL features (Optimistic UI, refetchqueries, cache) if possible
+ * Automated testing (dredd.io)
  * RESTful++ Backend For Testing
    * Non-essential items
      * Multiple File upload example (to local folder)

@@ -1,6 +1,6 @@
 ## Latest Release (2019 May 25 1630 +8 GMT)
 
-[https://github.com/ais-one/vue-crud-x/releases/tag/0.1.11](https://github.com/ais-one/vue-crud-x/releases/tag/0.1.12)
+[https://github.com/ais-one/vue-crud-x/releases/tag/0.1.12](https://github.com/ais-one/vue-crud-x/releases/tag/0.1.12)
 
 ## Upcoming Release (Planned - 25 Jun 2019)
 

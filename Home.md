@@ -1,13 +1,12 @@
-## Latest Release (2019 Apr 25 0815 +8 GMT)
+## Latest Release (2019 May 25 1630 +8 GMT)
 
-[https://github.com/ais-one/vue-crud-x/releases/tag/0.1.11](https://github.com/ais-one/vue-crud-x/releases/tag/0.1.11)
+[https://github.com/ais-one/vue-crud-x/releases/tag/0.1.11](https://github.com/ais-one/vue-crud-x/releases/tag/0.1.12)
 
-## Upcoming Release (Planned - 25 May 2019)
+## Upcoming Release (Planned - 25 Jun 2019)
 
-### Version 0.1.12
- * improvement: add test from dredd.io when ready
- * improvement: more graphql features if possible (optimistic UI, refetch queries, cache)
- * chore: clean up and improve code when possible
+### Version 0.1.13
+ * improvement: backend, add testing?
+ * chore: clean up and improve code when possible, bug fixes
  * chore: package updates
  * chore: monitor VuetifyJS 2 & VueJS 3 updates, start migration from beta release onwards
 

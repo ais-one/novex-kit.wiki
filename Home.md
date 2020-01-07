@@ -1,5 +1,6 @@
 ## Items Todo or under consideration, not in order of priority
 
+0. **Preparing for VueJS 3**
 1. API automated testing
 2. End-to-end automated testing
 3. Implementation on another UI (e.g. Ant Design)

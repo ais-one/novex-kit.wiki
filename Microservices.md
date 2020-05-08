@@ -1,0 +1,4 @@
+- One database per service
+  - each service is independent of other service
+  - pick suitable DB for each service
+  - single DB shared between services could be single point of failure...

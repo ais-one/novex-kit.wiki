@@ -11,3 +11,7 @@
       - slowest path
       - point of failures
   - Async
+    - Event bus
+      - not realtime
+      - not easy to implement
+      - dependency still

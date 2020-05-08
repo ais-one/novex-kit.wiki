@@ -2,3 +2,12 @@
   - each service is independent of other service
   - pick suitable DB for each service
   - single DB shared between services could be single point of failure...
+
+- Data between services Sync / Async
+  - Sync
+    - Service calls other service/s
+      - web of dependency
+      - failure
+      - slowest path
+      - point of failures
+  - Async

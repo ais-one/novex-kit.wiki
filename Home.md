@@ -2,6 +2,7 @@
 
 Urgent
 
+- git clone without git history
 - disable console.log in production
 - docker for MongoDB in UAT - GCP
 - docker for NodeJS in UAT - GCP

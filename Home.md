@@ -1,9 +1,15 @@
-# Todo List
+## Articles
 
-Urgent
+- [Vite Vue3 ApolloClient3](https://dev.to/aisone/getting-vite-vue-3-and-apollo-client-3-running-51bp)
+- [Mongodb on WSL Ubuntu](https://dev.to/zenika/setup-mongodb-on-wsl-ubuntu-18-04-167)
+- [Caveats when choosing 3rd Party Libraries](https://dev.to/zenika/caveats-when-choosing-3rd-party-libraries-for-your-application-3g3e)
+- [Vue Express Crud Cookbook](https://dev.to/aisone/vuejs-expressjs-crud-cookbook-46l0)
+- [Lit Element & Vue](https://medium.zenika.com/using-lit-element-with-vue-js-fa873df4f2a4)
+- [Apollo Express Serverless](https://codeburst.io/apollo-graphql-server-express-google-cloud-function-serverless-framework-dbb6b5cf4bb3)
+- [Crud Component Using Vue And Vuetify](https://codeburst.io/vue-crud-x-a-highly-customisable-crud-component-using-vuejs-and-vuetify-2b1539ce2054)
+
+# Todo List
+- CICD for monorepo
 - git clone without git history
 - disable console.log in production
 
-Not So Urgent
-- web components dialog
-- Web socket services...

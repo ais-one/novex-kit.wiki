@@ -8,8 +8,3 @@
 - [Apollo Express Serverless](https://codeburst.io/apollo-graphql-server-express-google-cloud-function-serverless-framework-dbb6b5cf4bb3)
 - [Crud Component Using Vue And Vuetify](https://codeburst.io/vue-crud-x-a-highly-customisable-crud-component-using-vuejs-and-vuetify-2b1539ce2054)
 
-# Todo List
-- CICD for monorepo
-- git clone without git history
-- disable console.log in production
-

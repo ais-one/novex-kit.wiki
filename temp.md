@@ -1,3 +1,6 @@
+- https://docs.docker.com/develop/develop-images/dockerfile_best-practices/#user
+- https://kubernetes.io/docs/tasks/configure-pod-container/security-context
+
 ```
 apiVersion: apps/v1
 kind: Deployment

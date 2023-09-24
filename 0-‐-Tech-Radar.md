@@ -1,0 +1,6 @@
+- GraphQL alternative?
+  - https://github.com/trpc/trpc/discussions/2034
+- Joi alternative?
+  - https://github.com/colinhacks/zod
+- MSW
+- use of native nodejs test runner

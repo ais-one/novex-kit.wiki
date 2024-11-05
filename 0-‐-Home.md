@@ -1,3 +1,20 @@
+## Todo
+
+- CICD
+  - run tests in github actions
+  - implement deployment gates?
+
+- T4t
+  - auto complete
+  - link to
+  - image display
+
+- FE
+  - more than 1 project supported on FE ?
+
+
+
+
 ## Articles
 
 - [Vite Vue3 ApolloClient3](https://dev.to/aisone/getting-vite-vue-3-and-apollo-client-3-running-51bp)

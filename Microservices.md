@@ -21,6 +21,4 @@
 
 [labels-2026-01-26.pdf](https://github.com/user-attachments/files/24877293/labels-2026-01-26.pdf)
 
-
-![WhatsApp Image 2026-01-24 at 3 38 02 AM](https://github.com/user-attachments/assets/b61cc1ae-ec8a-440f-ac7f-4235ae067564)
-
+<img src="https://github.com/user-attachments/assets/b61cc1ae-ec8a-440f-ac7f-4235ae067564" width="200" height="150" alt="Alt text for the image" />
